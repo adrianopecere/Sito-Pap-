@@ -16,8 +16,8 @@
   "it": "Racconti"
  },
  "nav.events": {
-  "en": "Events",
-  "it": "Eventi"
+  "en": "Talks & Events",
+  "it": "Incontri ed eventi"
  },
  "nav.media": {
   "en": "Media",
@@ -68,8 +68,8 @@
   "it": "Racconti e reportage"
  },
  "title.events": {
-  "en": "Events",
-  "it": "Eventi"
+  "en": "Talks & Events",
+  "it": "Incontri ed eventi"
  },
  "title.media": {
   "en": "Media",
@@ -108,8 +108,8 @@
   "it": "Reportage di viaggio e racconti di Paolo Pecere."
  },
  "desc.events": {
-  "en": "Upcoming and past events with Paolo Pecere.",
-  "it": "Eventi in programma e passati con Paolo Pecere."
+  "en": "Upcoming and past talks and events with Paolo Pecere.",
+  "it": "Incontri ed eventi in programma e passati con Paolo Pecere."
  },
  "desc.media": {
   "en": "Video and podcasts with Paolo Pecere.",

@@ -172,7 +172,7 @@ della lista `"recent"` (il primo è quello più a sinistra).
 
 **File**: `content/events.json`, lista `"events"`.
 
-**Compare in**: pagina Events (`/events/` e `/it/events/`); gli eventi futuri compaiono
+**Compare in**: pagina Talks & Events / Incontri ed eventi (`/events/` e `/it/events/`); gli eventi futuri compaiono
 anche in home (al massimo tre, i più vicini).
 
 | Campo | | Contenuto |
@@ -200,23 +200,28 @@ dal più vicino al più lontano, quelli passati dal più recente. Il passaggio d
 a «Passati» avviene da solo il giorno dopo la fine dell'evento, anche senza rigenerare il
 sito. Gli eventi passati non vanno cancellati.
 
-**Esempio**: la lista è ancora vuota, quindi non c'è una voce reale da copiare. Questo è
-il modello che si trova in `content/events.json` alla voce `_example` (i dati sono finti):
+**Esempio** (voce esistente; la stessa è copiata anche in `content/events.json` alla voce
+`_example`):
 
     {
-     "date": "2027-01-15",
-     "time": "18:30",
+     "date": "2024-05-25",
+     "time": "18:00",
      "title": {
       "it": "Presentazione di «Il senso della natura»",
-      "en": "Book launch: «Il senso della natura»"
+      "en": "Book presentation: «Il senso della natura»"
      },
-     "venue": "Libreria Esempio",
-     "city": "Roma",
-     "with": "Nome Cognome",
-     "url": "https://example.org/evento"
+     "venue": {
+      "it": "Sala delle Mura, Castello Sforzesco",
+      "en": "Sala delle Mura, Castello Sforzesco"
+     },
+     "city": "Novara",
+     "with": "Valter Porzio",
+     "description": {
+      "it": "Circolo dei lettori di Novara, rassegna «Ritornare alla natura».",
+      "en": "Circolo dei lettori Novara, «Ritornare alla natura» series."
+     },
+     "url": "https://novara.circololettori.it/il-senso-della-natura/"
     }
-
-Quando esisterà il primo evento reale, sostituisci questo esempio con quello.
 
 ## Altre sezioni
 

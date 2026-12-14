@@ -1,5 +1,392 @@
 {
  "_help": "One object per event, in any order. Required: date (YYYY-MM-DD) and title. Optional: time (HH:MM), end_date, venue, city, with (other speakers), description, url (link to the event page), link_label. title, venue, with and description can be plain text (shown in both languages) or {\"en\": \"...\", \"it\": \"...\"}. The site sorts events and moves them from 'Upcoming' to 'Past' by itself.",
- "_example": {"date": "2027-01-15", "time": "18:30", "title": {"it": "Presentazione di «Il senso della natura»", "en": "Book launch: «Il senso della natura»"}, "venue": "Libreria Esempio", "city": "Roma", "with": "Nome Cognome", "url": "https://example.org/evento"},
- "events": []
+ "_example": {
+  "date": "2024-05-25",
+  "time": "18:00",
+  "title": {
+   "it": "Presentazione di «Il senso della natura»",
+   "en": "Book presentation: «Il senso della natura»"
+  },
+  "venue": {
+   "it": "Sala delle Mura, Castello Sforzesco",
+   "en": "Sala delle Mura, Castello Sforzesco"
+  },
+  "city": "Novara",
+  "with": "Valter Porzio",
+  "description": {
+   "it": "Circolo dei lettori di Novara, rassegna «Ritornare alla natura».",
+   "en": "Circolo dei lettori Novara, «Ritornare alla natura» series."
+  },
+  "url": "https://novara.circololettori.it/il-senso-della-natura/"
+ },
+ "events": [
+  {
+   "date": "2024-03-07",
+   "time": "12:00",
+   "title": "The Turn in Kant's Dynamics and its Motivations",
+   "venue": "Université libre de Bruxelles",
+   "city": {
+    "it": "Bruxelles",
+    "en": "Brussels"
+   },
+   "description": {
+    "it": "Relazione al convegno internazionale «Kant's Dynamic Theory of Matter» (7–8 marzo 2024).",
+    "en": "Paper at the international conference «Kant's Dynamic Theory of Matter» (7–8 March 2024)."
+   },
+   "url": "https://phi.phisoc.ulb.be/international-conference-kants-dynamic-theory-of-matter-7-8-march-2024"
+  },
+  {
+   "date": "2024-04-12",
+   "time": "17:30",
+   "title": {
+    "it": "Presentazione di «Il senso della natura»",
+    "en": "Book presentation: «Il senso della natura»"
+   },
+   "venue": {
+    "it": "Orto Botanico, rassegna «Amici del libro»",
+    "en": "Orto Botanico, «Amici del libro» series"
+   },
+   "city": "Palermo",
+   "url": "https://www.palermotoday.it/eventi/amici-del-libro-paolo-pecere-senso-della-natura.html"
+  },
+  {
+   "date": "2024-05-09",
+   "time": "18:30",
+   "title": {
+    "it": "Presentazione di «Il senso della natura»",
+    "en": "Book presentation: «Il senso della natura»"
+   },
+   "venue": "Libreria Moderna Udinese",
+   "city": "Udine",
+   "with": "Remo Andrea Politeo",
+   "description": {
+    "it": "Festival vicino/lontano.",
+    "en": "vicino/lontano festival."
+   },
+   "url": "https://www.vicinolontano.it/eventi/il-senso-della-natura/"
+  },
+  {
+   "date": "2024-05-21",
+   "time": "18:00",
+   "title": {
+    "it": "Presentazione di «Il senso della natura»",
+    "en": "Book presentation: «Il senso della natura»"
+   },
+   "venue": "Musei Civici",
+   "city": "Reggio Emilia",
+   "description": {
+    "it": "Presentazione con reading musicale a base di percussioni.",
+    "en": "Presentation with a musical reading with percussion."
+   },
+   "url": "https://www.reggionline.com/senso-della-natura-paolo-pecere-ospite-dei-musei-civici/"
+  },
+  {
+   "date": "2024-05-25",
+   "time": "18:00",
+   "title": {
+    "it": "Presentazione di «Il senso della natura»",
+    "en": "Book presentation: «Il senso della natura»"
+   },
+   "venue": {
+    "it": "Sala delle Mura, Castello Sforzesco",
+    "en": "Sala delle Mura, Castello Sforzesco"
+   },
+   "city": "Novara",
+   "with": "Valter Porzio",
+   "description": {
+    "it": "Circolo dei lettori di Novara, rassegna «Ritornare alla natura».",
+    "en": "Circolo dei lettori Novara, «Ritornare alla natura» series."
+   },
+   "url": "https://novara.circololettori.it/il-senso-della-natura/"
+  },
+  {
+   "date": "2024-06-07",
+   "time": "18:30",
+   "title": {
+    "it": "Presentazione di «Il senso della natura»",
+    "en": "Book presentation: «Il senso della natura»"
+   },
+   "venue": "MAXXI, Sala Carlo Scarpa",
+   "city": "Roma",
+   "with": "Tiziana Lo Porto",
+   "description": {
+    "it": "Segue un reading sonoro dell'autore con Teho Teardo.",
+    "en": "Followed by a sound reading by the author with Teho Teardo."
+   },
+   "url": "https://www.maxxi.art/en/events/il-senso-della-natura-sette-sentieri-per-la-terra/"
+  },
+  {
+   "date": "2024-06-08",
+   "title": {
+    "it": "Presentazione di «Il senso della natura»",
+    "en": "Book presentation: «Il senso della natura»"
+   },
+   "venue": "Una Marina di Libri",
+   "city": "Palermo",
+   "with": "Michele Cometa"
+  },
+  {
+   "date": "2024-06-17",
+   "title": {
+    "it": "«Il senso della natura», diretta del podcast «Illuminismo psichedelico»",
+    "en": "«Il senso della natura», live recording of the podcast «Illuminismo psichedelico»"
+   },
+   "venue": "Wood & Connection",
+   "city": "Caserta",
+   "url": "https://www.audible.it/podcast/111-Il-Senso-della-Natura-Live-a-Wood-Connection/B0D799RMF5",
+   "link_label": {
+    "it": "Ascolta",
+    "en": "Listen"
+   }
+  },
+  {
+   "date": "2024-06-18",
+   "time": "18:00",
+   "title": {
+    "it": "Presentazione di «Il senso della natura»",
+    "en": "Book presentation: «Il senso della natura»"
+   },
+   "venue": "Libreria Laformadelibro",
+   "city": "Padova",
+   "with": "Martino Dalla Valle",
+   "url": "https://www.viadelcarmine.it/eventi/paolo-pecere-presenta-il-senso-della-natura/"
+  },
+  {
+   "date": "2024-06-21",
+   "title": {
+    "it": "Presentazione di «Il senso della natura»",
+    "en": "Book presentation: «Il senso della natura»"
+   },
+   "venue": "Ocean Space",
+   "city": "Venezia",
+   "with": "Davide Tolfo",
+   "url": "https://www.ocean-space.org/activities/presentazione-libro-pecere"
+  },
+  {
+   "date": "2024-07-05",
+   "time": "18:30",
+   "title": "Sette sentieri per la Terra",
+   "venue": {
+    "it": "Piazza del Plebiscito, Ulisse Fest",
+    "en": "Piazza del Plebiscito, Ulisse Fest"
+   },
+   "city": "Ancona",
+   "url": "https://ulissefest.it/evento/sette-sentieri-la-terra"
+  },
+  {
+   "date": "2024-09-07",
+   "title": "Risvegliare il senso della natura",
+   "venue": "Festivaletteratura",
+   "city": "Mantova",
+   "description": {
+    "it": "Lezioni orizzontali.",
+    "en": "Lezioni orizzontali (horizontal lessons)."
+   },
+   "url": "https://www.festivaletteratura.it/it/2024/eventi/98-risvegliare-il-senso-della-natura-4439"
+  },
+  {
+   "date": "2024-10-09",
+   "title": "The autonomy of mind and reason",
+   "venue": "Italian Academy, Columbia University",
+   "city": "New York",
+   "description": {
+    "it": "Seminario da fellow dell'Italian Academy.",
+    "en": "Fellow's seminar at the Italian Academy."
+   },
+   "url": "https://italianacademy.columbia.edu/directory/paolo-pecere"
+  },
+  {
+   "date": "2024-11-18",
+   "time": "19:00",
+   "title": {
+    "it": "Presentazione di «Il senso della natura»",
+    "en": "Book presentation: «Il senso della natura»"
+   },
+   "venue": {
+    "it": "Libreria Sullaluna",
+    "en": "Sullaluna bookshop"
+   },
+   "city": "New York",
+   "with": "Michele Cometa",
+   "url": "https://www.sullalunavenezia.it/event/paolo-pecere-il-senso-della-natura-sette-sentieri-per-la-terra/"
+  },
+  {
+   "date": "2025-02-22",
+   "title": {
+    "it": "Incontro: «Il senso della natura»",
+    "en": "Talk: «Il senso della natura»"
+   },
+   "venue": {
+    "it": "Associazione «La città invisibile»",
+    "en": "«La città invisibile» association"
+   },
+   "city": "Comacchio",
+   "url": "https://www.ilrestodelcarlino.it/ferrara/cronaca/ll-senso-della-natura-con-eb732bfa"
+  },
+  {
+   "date": "2025-02-27",
+   "title": "L'alternativa nomade",
+   "venue": "Palazzo delle Esposizioni",
+   "city": "Roma",
+   "with": {
+    "it": "Felice Cimatti, modera Andrea Cortellessa",
+    "en": "Felice Cimatti, chaired by Andrea Cortellessa"
+   },
+   "description": {
+    "it": "In occasione della mostra «Francesco Clemente. Anima nomade».",
+    "en": "On the occasion of the exhibition «Francesco Clemente. Anima nomade»."
+   },
+   "url": "https://www.palazzoesposizioniroma.it/media/incontro-con-felice-cimatti-e-paolo-pecere-lalternativa-nomade",
+   "link_label": {
+    "it": "Guarda il video",
+    "en": "Watch the video"
+   }
+  },
+  {
+   "date": "2025-05-28",
+   "time": "18:00",
+   "title": {
+    "it": "Presentazione di «Il senso della natura»",
+    "en": "Book presentation: «Il senso della natura»"
+   },
+   "venue": {
+    "it": "Unimont, rassegna «racCONTA LA MONTAGNA»",
+    "en": "Unimont, «racCONTA LA MONTAGNA» series"
+   },
+   "city": "Edolo",
+   "url": "https://www.quibrescia.it/natura/2025/05/25/il-senso-della-natura-paolo-pecere-mercoledi-a-unimont-edolo/767845"
+  },
+  {
+   "date": "2025-06-28",
+   "title": {
+    "it": "Incontro su «Il dio che danza»",
+    "en": "Talk on «Il dio che danza»"
+   },
+   "venue": "L'Officina APS",
+   "url": "https://www.officinaaps.org/en/attivita-e-collaborazioni/for-the-cycle-on-the-footsteps-of-a-dancing-god-a-meeting-with-paolo-pecere/"
+  },
+  {
+   "date": "2025-08-31",
+   "time": "21:30",
+   "title": "La musica della natura",
+   "venue": {
+    "it": "Fortezza Firmafede, Festival della Mente",
+    "en": "Fortezza Firmafede, Festival della Mente"
+   },
+   "city": "Sarzana",
+   "with": "Lorenzo Jovanotti",
+   "url": "https://www.festivaldellamente.it/it/evento-n-33-2025/"
+  },
+  {
+   "date": "2025-09-14",
+   "title": "2084 – Pensiero stupendo",
+   "description": {
+    "it": "Festival organizzato da Belleville La Scuola.",
+    "en": "Festival organised by Belleville La Scuola."
+   },
+   "url": "https://www.bellevillelascuola.com/2084-edizione-25/"
+  },
+  {
+   "date": "2025-11-24",
+   "time": "18:30",
+   "title": "Aquí debajo había un bosque: el sentido de viajar hoy",
+   "venue": "CCCB",
+   "city": {
+    "it": "Barcellona",
+    "en": "Barcelona"
+   },
+   "with": "Borja Bagunyà",
+   "url": "https://www.cccb.org/en/w/activities/paolo-pecere-and-borja-bagunya"
+  },
+  {
+   "date": "2026-02-14",
+   "time": "12:00",
+   "title": "Il senso della Terra. Raccontare e comprendere i luoghi dall’ecologia alla letteratura",
+   "venue": {
+    "it": "Fonderie Limone, rassegna «Rivelazioni» (Moncalieri Legge)",
+    "en": "Fonderie Limone, «Rivelazioni» series (Moncalieri Legge)"
+   },
+   "city": "Moncalieri",
+   "url": "https://www.torinoggi.it/2026/02/04/leggi-notizia/argomenti/moncalieri-1/articolo/ritorna-moncalieri-legge-il-festival-dedicato-a-lettura-parola-e-cultura-condivisa.html"
+  },
+  {
+   "date": "2026-03-01",
+   "time": "12:00",
+   "title": {
+    "it": "Presentazione di «Nature ribelli. Viaggio nella metamorfosi climatica alle foci del Po»",
+    "en": "Book presentation: «Nature ribelli. Viaggio nella metamorfosi climatica alle foci del Po»"
+   },
+   "venue": "TESTO, Stazione Leopolda",
+   "city": "Firenze",
+   "with": {
+    "it": "Francesco Danesi della Sala, modera Andrea Gessner",
+    "en": "Francesco Danesi della Sala, chaired by Andrea Gessner"
+   },
+   "description": {
+    "it": "Paolo Pecere è autore della postfazione.",
+    "en": "Paolo Pecere wrote the afterword."
+   },
+   "url": "https://www.wetlandsbooks.com/en/eventi/testo-stazione-leopolda-firenze"
+  },
+  {
+   "date": "2026-03-12",
+   "title": {
+    "it": "Dialogo sull'origine dell'arte",
+    "en": "A dialogue on the origins of art"
+   },
+   "venue": {
+    "it": "Teatro Kismet, rassegna «Umano non umano»",
+    "en": "Teatro Kismet, «Umano non umano» series"
+   },
+   "city": "Bari",
+   "with": "Domingo Milella, Nicola Lagioia",
+   "url": "https://iltaccodibacco.it/puglia/eventi/316538.html"
+  },
+  {
+   "date": "2026-07-13",
+   "time": "18:00",
+   "title": "La roccia, il corpo e la danza: intorno all'arte preistorica",
+   "venue": "Scuola Piccola Zattere",
+   "city": "Venezia",
+   "with": "Cristina Kristal Rizzo",
+   "url": "https://scuolapiccolazattere.com/en/events/la-roccia-il-corpo-e-la-danza-intorno-allarte-preistorica"
+  },
+  {
+   "date": "2026-09-04",
+   "time": "18:45",
+   "title": "Il fuoco e la terra",
+   "venue": {
+    "it": "Teatro degli Impavidi, Festival della Mente",
+    "en": "Teatro degli Impavidi, Festival della Mente"
+   },
+   "city": "Sarzana",
+   "url": "https://www.festivaldellamente.it/it/evento-n-3-2026/"
+  },
+  {
+   "date": "2026-10-16",
+   "time": "11:00",
+   "title": "Qualcosa ci muove",
+   "venue": {
+    "it": "Circolo dei lettori, Torino Spiritualità",
+    "en": "Circolo dei lettori, Torino Spiritualità"
+   },
+   "city": "Torino",
+   "with": {
+    "it": "Simone Campa (musica) e Ilaria Laterza (danza)",
+    "en": "Simone Campa (music) and Ilaria Laterza (dance)"
+   },
+   "url": "https://www.mentelocale.it/torino/139409-qualcosa-ci-muove.htm"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "17:00",
+   "title": "Che cos'è l'arte preistorica?",
+   "venue": {
+    "it": "Museo di Storia Naturale, Palæomovies Film Fest",
+    "en": "Natural History Museum, Palæomovies Film Fest"
+   },
+   "city": "Trieste",
+   "url": "https://www.triesteprima.it/eventi/palaomovies-film-fest-2026-15758206.html"
+  }
+ ]
 }
