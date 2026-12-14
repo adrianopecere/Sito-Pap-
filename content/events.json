@@ -21,6 +21,100 @@
  },
  "events": [
   {
+   "date": "2023-05-28",
+   "time": "20:30",
+   "title": {
+    "it": "Presentazione di «La natura della mente»",
+    "en": "Book presentation: «La natura della mente»"
+   },
+   "venue": "Festival Treccani della lingua italiana",
+   "city": "Roma",
+   "url": "https://www.carocci.it/appuntamenti/categoria/presentazioni/2023-05"
+  },
+  {
+   "date": "2023-06-10",
+   "time": "21:00",
+   "title": {
+    "it": "Presentazione di «Il dio che danza»",
+    "en": "Book presentation: «Il dio che danza»"
+   },
+   "venue": "Villa Aldini",
+   "city": "Bologna",
+   "description": {
+    "it": "Incontro al termine dello spettacolo «Baccanti», rassegna inosservanza 2023.",
+    "en": "Talk after the performance of «Baccanti», inosservanza 2023 series."
+   },
+   "url": "https://www.bibliotechebologna.it/events/il-dio-che-danza"
+  },
+  {
+   "date": "2023-10-07",
+   "title": {
+    "it": "Incontro su «Il dio che danza»",
+    "en": "Talk on «Il dio che danza»"
+   },
+   "venue": "L'Officina APS",
+   "city": "Città della Pieve",
+   "url": "https://www.officinaaps.org/en/attivita-e-collaborazioni/for-the-cycle-on-the-footsteps-of-a-dancing-god-a-meeting-with-paolo-pecere/"
+  },
+  {
+   "date": "2023-12-13",
+   "time": "18:00",
+   "title": {
+    "it": "Presentazione di «La natura della mente»",
+    "en": "Book presentation: «La natura della mente»"
+   },
+   "venue": {
+    "it": "Collegio Ghislieri, ciclo «I libri della filosofia»",
+    "en": "Collegio Ghislieri, «I libri della filosofia» series"
+   },
+   "city": "Pavia",
+   "with": {
+    "it": "Paola Rumore e Alfredo Paternoster; introduce e modera Luca Fonnesu",
+    "en": "Paola Rumore and Alfredo Paternoster; introduced and chaired by Luca Fonnesu"
+   },
+   "url": "https://www.unipv.news/eventi/la-natura-della-mente-da-cartesio-alle-scienze-cognitive"
+  },
+  {
+   "date": "2024-04-15",
+   "time": "15:00",
+   "title": "Come capire le menti animali (e quindi la nostra)",
+   "venue": {
+    "it": "Università di Bari, Sala riunioni del DIRIUM",
+    "en": "University of Bari, DIRIUM meeting room"
+   },
+   "city": "Bari",
+   "description": {
+    "it": "Seminario per i dottorati dell'Università di Bari.",
+    "en": "Seminar for the University of Bari doctoral programmes."
+   },
+   "url": "https://www.uniba.it/en/phd-courses/historical-and-philosophical-heritage-for-sustainable-innovation/training-programme/daf/xxxviii-cycle/seminari-consigliati"
+  },
+  {
+   "date": "2024-04-15",
+   "time": "18:00",
+   "title": "Il senso della natura. Sette sentieri per la terra",
+   "venue": {
+    "it": "Libreria Laterza, rassegna «Primavera Filosofica»",
+    "en": "Libreria Laterza, «Primavera Filosofica» series"
+   },
+   "city": "Bari",
+   "url": "https://www.uniba.it/en/phd-courses/historical-and-philosophical-heritage-for-sustainable-innovation/training-programme/daf/xxxviii-cycle/seminari-consigliati"
+  },
+  {
+   "date": "2024-06-10",
+   "time": "17:00",
+   "title": {
+    "it": "Presentazione di «La natura della mente»",
+    "en": "Book presentation: «La natura della mente»"
+   },
+   "venue": {
+    "it": "Online (Zoom)",
+    "en": "Online (Zoom)"
+   },
+   "with": "Cristina Meini, Enrico Pasini",
+   "url": "https://www.carocci.it/appuntamento/la-natura-della-mente-3"
+  },
+  {
    "date": "2024-03-07",
    "time": "12:00",
    "title": "The Turn in Kant's Dynamics and its Motivations",
@@ -263,7 +357,8 @@
     "en": "Talk: «Il senso della natura»"
    },
    "venue": "L'Officina APS",
-   "city": "Città della Pieve"
+   "city": "Città della Pieve",
+   "url": "https://www.officinaaps.org/en/attivita-e-collaborazioni/for-the-cycle-on-the-footsteps-of-a-dancing-god-a-meeting-with-paolo-pecere/"
   },
   {
    "date": "2025-08-31",
