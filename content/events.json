@@ -21,6 +21,42 @@
  },
  "events": [
   {
+   "date": "2023-04-21",
+   "title": "Life & Miracles",
+   "venue": {
+    "it": "Fondazione Giorgio Cini, Isola di San Giorgio Maggiore",
+    "en": "Fondazione Giorgio Cini, Isola di San Giorgio Maggiore"
+   },
+   "city": "Venezia",
+   "description": {
+    "it": "Lezione pubblica della fotografa Cristina de Middel; modera Paolo Pecere.",
+    "en": "Public lecture by the photographer Cristina de Middel, chaired by Paolo Pecere."
+   },
+   "url": "https://www.cini.it/en/?p=90406"
+  },
+  {
+   "date": "2023-06-18",
+   "title": {
+    "it": "Dialogo con Alessandro Testa",
+    "en": "In conversation with Alessandro Testa"
+   },
+   "venue": {
+    "it": "Lettera 423, Festival della Lettura",
+    "en": "Lettera 423 reading festival"
+   },
+   "city": "Isernia"
+  },
+  {
+   "date": "2023-10-04",
+   "title": {
+    "it": "Presentazione di «Il dio che danza»",
+    "en": "Book presentation: «Il dio che danza»"
+   },
+   "venue": "Teatro della Tosse",
+   "city": "Genova",
+   "with": "Alessandra Vannucci"
+  },
+  {
    "date": "2023-05-28",
    "time": "20:30",
    "title": {
