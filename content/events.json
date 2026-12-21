@@ -647,8 +647,9 @@
    }
   },
   {
-   "date": "2023-06-29",
-   "title": "Kant on the chemistry of mind",
+   "date": "2023-06-30",
+   "time": "13:00",
+   "title": "Kant and Chemical Conjectures on Empirical Thinking",
    "venue": "Freie Universität Berlin",
    "city": {
     "it": "Berlino",
@@ -659,6 +660,19 @@
     "en": "International conference «Chemical Transformations of Medical Relevance in the Eighteenth Century»."
    },
    "url": "https://www.episteme.fu-berlin.de/veranstaltungen/Vorschau/2023/tagung_chemical-transformations.html"
+  },
+  {
+   "date": "2023-11-13",
+   "time": "10:50",
+   "title": "Dalle Baccanti al pensiero della differenza",
+   "venue": "Teatro Palladium",
+   "city": "Roma",
+   "with": "Adriana Cavarero",
+   "description": {
+    "it": "«Filosofia in dialogo», Dipartimento di Filosofia, comunicazione, spettacolo dell’Università Roma Tre, per la Giornata mondiale della filosofia.",
+    "en": "«Filosofia in dialogo», Department of Philosophy, Communication and Performing Arts, University of Roma Tre, for World Philosophy Day."
+   },
+   "url": "https://teatropalladium.uniroma3.it/evento/filosofia-in-dialogo/"
   }
  ]
 }
