@@ -40,6 +40,10 @@
    "id": "crisi-e-storia",
    "category": "research",
    "title": "Crisi e storia. A partire da Ernesto de Martino",
+   "imprint": {
+    "it": "S. De Matteis, P. Pecere (a cura di), con un saggio introduttivo di C. Ginzburg. Meltemi, Milano 2025",
+    "en": "Edited by S. De Matteis and P. Pecere, with an introductory essay by C. Ginzburg. Meltemi, Milan 2025"
+   },
    "cover": "img/covers/crisi-e-storia.jpg",
    "original_language": "it",
    "desc": {
@@ -52,6 +56,7 @@
    "id": "la-natura-della-mente",
    "category": "research",
    "title": "La natura della mente. Da Cartesio alle scienze cognitive",
+   "imprint": "Carocci, 2023",
    "cover": "img/covers/la-natura-della-mente.jpg",
    "original_language": "it",
    "desc": {
@@ -64,6 +69,10 @@
    "id": "mechanism-life-and-mind",
    "category": "research",
    "title": "Mechanism, Life and Mind in Modern Natural Philosophy",
+   "imprint": {
+    "it": "A. Clericuzio, P. Pecere, C.T. Wolfe (a cura di). Springer, 2022",
+    "en": "Edited by A. Clericuzio, P. Pecere and C.T. Wolfe. Springer, 2022"
+   },
    "cover": "img/covers/mechanism-life-and-mind.jpg",
    "original_language": "en",
    "desc": {
@@ -76,6 +85,7 @@
    "id": "soul-mind-and-brain",
    "category": "research",
    "title": "Soul, Mind and Brain from Descartes to Cognitive Science",
+   "imprint": "Springer, 2020",
    "cover": "img/covers/soul-mind-and-brain.jpg",
    "original_language": "en",
    "desc": {
@@ -88,6 +98,10 @@
    "id": "il-libro-della-natura-1",
    "category": "research",
    "title": "Il libro della natura, vol. I",
+   "imprint": {
+    "it": "P. Pecere (a cura di). Carocci, 2015",
+    "en": "Edited by P. Pecere. Carocci, 2015"
+   },
    "cover": "img/covers/il-libro-della-natura-1.jpg",
    "original_language": "it",
    "desc": {
@@ -100,6 +114,7 @@
    "id": "il-libro-della-natura-2",
    "category": "research",
    "title": "Il libro della natura, vol. II",
+   "imprint": "Carocci, 2015",
    "cover": "img/covers/il-libro-della-natura-2.jpg",
    "original_language": "it",
    "desc": {
@@ -136,6 +151,10 @@
    "id": "meccanica-quantistica",
    "category": "research",
    "title": "Meccanica quantistica, rappresentazione, realtà",
+   "imprint": {
+    "it": "Con N. Argentieri e A. Bassi. Bibliopolis, Napoli 2012",
+    "en": "With N. Argentieri and A. Bassi. Bibliopolis, Naples 2012"
+   },
    "cover": "img/covers/meccanica-quantistica.jpg",
    "original_language": "it",
    "desc": {
@@ -160,6 +179,10 @@
    "id": "demonstrative-and-non-demonstrative-reasoning",
    "category": "research",
    "title": "Demonstrative and Non-demonstrative Reasoning in Mathematics and Natural Science",
+   "imprint": {
+    "it": "C. Cellucci, P. Pecere (a cura di). Edizioni dell’Ateneo, Cassino 2006",
+    "en": "Edited by C. Cellucci and P. Pecere. Edizioni dell’Ateneo, Cassino 2006"
+   },
    "cover": "img/covers/demonstrative-and-non-demonstrative-reasoning.jpg",
    "original_language": null,
    "desc": {},
@@ -192,6 +215,10 @@
    "id": "il-senso-della-natura",
    "category": "fiction",
    "title": "Il senso della natura. Sette sentieri per la terra",
+   "imprint": {
+    "it": "Sellerio, Palermo 2024. Premio Russo Pozzale e Premio Val d'Aosta 2024",
+    "en": "Sellerio, Palermo 2024. Premio Russo Pozzale and Premio Val d'Aosta 2024"
+   },
    "cover": "img/covers/il-senso-della-natura.jpg",
    "original_language": "it",
    "desc": {
@@ -204,6 +231,10 @@
    "id": "el-sentido-de-la-naturaleza",
    "category": "fiction",
    "title": "El sentido de la naturaleza. Siete sendas por la tierra",
+   "imprint": {
+    "it": "Trad. di X. González Rovira. Anagrama, Barcelona 2025",
+    "en": "Translated by X. González Rovira. Anagrama, Barcelona 2025"
+   },
    "cover": "img/covers/el-sentido-de-la-naturaleza.jpg",
    "original_language": "es",
    "desc": {
@@ -217,6 +248,7 @@
    "id": "il-dio-che-danza",
    "category": "fiction",
    "title": "Il dio che danza",
+   "imprint": "Nottetempo, 2021",
    "cover": "img/covers/il-dio-che-danza.jpg",
    "original_language": "it",
    "desc": {
@@ -229,6 +261,7 @@
    "id": "risorgere",
    "category": "fiction",
    "title": "Risorgere",
+   "imprint": "Chiarelettere, 2019",
    "cover": "img/covers/risorgere.jpg",
    "original_language": "it",
    "desc": {
@@ -241,6 +274,7 @@
    "id": "la-vita-lontana",
    "category": "fiction",
    "title": "La vita lontana",
+   "imprint": "Liberaria, 2018",
    "cover": "img/covers/la-vita-lontana.jpg",
    "original_language": "it",
    "desc": {
