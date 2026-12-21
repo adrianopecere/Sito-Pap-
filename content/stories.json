@@ -8,6 +8,12 @@
    },
    "items": [
     {
+     "title": "Mito e medicina",
+     "outlet": "L'integrale 11, Sacro",
+     "year": 2025,
+     "url": "https://www.lintegralerivista.it/titoli/sacro/"
+    },
+    {
      "title": "Il ritorno dei funghi magici",
      "outlet": "Lucy",
      "year": 2024,
@@ -24,6 +30,12 @@
      "outlet": "GATE",
      "year": 2024,
      "url": "https://gategate.it/il-buddha-delle-montagne/"
+    },
+    {
+     "title": "Bevande che allontanano il dolore",
+     "outlet": "L'integrale 7, Metamorfosi",
+     "year": 2023,
+     "url": "https://www.lintegralerivista.it/titoli/metamorfosi/"
     },
     {
      "title": "Il senso delle pitture rupestri",
