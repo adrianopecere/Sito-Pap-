@@ -67,21 +67,31 @@
   var today = now.getFullYear() + '-' + pad(now.getMonth() + 1) + '-' + pad(now.getDate());
   document.querySelectorAll('[data-events]').forEach(function (root) {
     var upcoming = root.querySelector('[data-events-upcoming]');
-    var past = root.querySelector('[data-events-past]');
+    var pasts = Array.prototype.slice.call(root.querySelectorAll('[data-events-past]'));
     var none = root.querySelector('[data-events-none]');
     var pastSection = root.querySelector('[data-events-past-section]');
+    var pastFor = function (el) {   /* the past list of the event's kind (academic / public) */
+      return pasts.filter(function (p) { return p.dataset.eventsPast === el.dataset.eventKind; })[0] || pasts[0];
+    };
     var items = Array.prototype.slice.call(root.querySelectorAll('[data-event-end]'));
     items.forEach(function (el) {
       var isPast = el.dataset.eventEnd < today;
+      var past = pasts.length ? pastFor(el) : null;
       if (isPast && upcoming && past && el.parentNode === upcoming) past.insertBefore(el, past.firstChild);
-      if (!isPast && upcoming && past && el.parentNode === past) upcoming.appendChild(el);
+      if (!isPast && upcoming && past && el.parentNode.hasAttribute('data-events-past')) upcoming.appendChild(el);
     });
-    if (upcoming && past) {
+    if (upcoming && pasts.length) {
       var byDate = function (dir) { return function (a, b) { return dir * a.dataset.eventStart.localeCompare(b.dataset.eventStart); }; };
       Array.prototype.slice.call(upcoming.children).sort(byDate(1)).forEach(function (el) { upcoming.appendChild(el); });
-      Array.prototype.slice.call(past.children).sort(byDate(-1)).forEach(function (el) { past.appendChild(el); });
+      var anyPast = false;
+      pasts.forEach(function (past) {
+        Array.prototype.slice.call(past.children).sort(byDate(-1)).forEach(function (el) { past.appendChild(el); });
+        var group = past.closest('[data-events-past-group]');
+        if (group) group.hidden = past.children.length === 0;
+        if (past.children.length) anyPast = true;
+      });
       if (none) none.hidden = upcoming.children.length !== 0;
-      if (pastSection) pastSection.hidden = past.children.length === 0;
+      if (pastSection) pastSection.hidden = !anyPast;
     }
   });
   /* home page: show only events that are still to come, and hide the block when there are none */
