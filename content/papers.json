@@ -329,9 +329,13 @@
    "items": [
     {
      "title": "Platonic Physics and Cosmological Becoming: Cassirer and Whitehead on the Timaeus",
-     "details": "in F. Petrucci (ed.), <em>Plato’s Timaeus</em>, Oxford University Press 2026 (online edition).",
+     "details": "in F. Petrucci (ed.), <em>Plato’s Timaeus</em>, De Gruyter 2026 (online edition).",
      "year": 2026,
      "links": [
+      {
+       "kind": "link",
+       "url": "https://www.degruyterbrill.com/database/wpr/entry/wpr.32830202/html"
+      },
       {
        "kind": "preprint",
        "url": "files/2026-timaeus-preprint.docx"
@@ -350,7 +354,7 @@
     },
     {
      "title": "Synthesis and the Unity of Mind: From Idealistic Philosophy to Psychology (and Back)",
-     "details": "in Lukas M. Verburgt (ed.), <em>The Early Years of Mind: Making Contemporary Philosophy and Psychology</em> (Oxford, 2025; online edn, Oxford Academic, 24 July 2025), pp. 101-119.",
+     "details": "in Lukas M. Verburgt (ed.), <em>The Early Years of Mind: Making Contemporary Philosophy and Psychology</em> (Oxford, 2025; online edn, Oxford Academic, 24 July 2025), pp. 107-125.",
      "year": 2025,
      "url": "https://doi.org/10.1093/oso/9780192869296.003.0005",
      "links": [
