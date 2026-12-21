@@ -505,6 +505,103 @@
    },
    "city": "Trieste",
    "url": "https://www.triesteprima.it/eventi/palaomovies-film-fest-2026-15758206.html"
+  },
+  {
+   "date": "2023-03-14",
+   "title": {
+    "it": "Convegno «Crisi e storia. A partire da Ernesto de Martino»",
+    "en": "Conference: «Crisi e storia. A partire da Ernesto de Martino»"
+   },
+   "venue": {
+    "it": "Università Roma Tre",
+    "en": "University of Roma Tre"
+   },
+   "city": "Roma",
+   "description": {
+    "it": "Convegno organizzato da Paolo Pecere e Stefano De Matteis.",
+    "en": "Conference organised by Paolo Pecere and Stefano De Matteis."
+   }
+  },
+  {
+   "date": "2023-10-26",
+   "title": "The hand and the figure. Hypotheses on prehistoric 'art'",
+   "venue": {
+    "it": "Università di Napoli Federico II",
+    "en": "University of Naples Federico II"
+   },
+   "city": "Napoli",
+   "description": {
+    "it": "Convegno «La mano, il cervello, la parola».",
+    "en": "Conference «La mano, il cervello, la parola»."
+   }
+  },
+  {
+   "date": "2024-01-17",
+   "title": "La dissoluzione della materia. L'eredità della fisica kantiana",
+   "venue": "Istituto Italiano per gli Studi Filosofici",
+   "city": "Napoli"
+  },
+  {
+   "date": "2024-02-29",
+   "title": "L'animismo oggi. Osservazioni filosofiche",
+   "venue": {
+    "it": "Sapienza Università di Roma",
+    "en": "Sapienza University of Rome"
+   },
+   "city": "Roma"
+  },
+  {
+   "date": "2025-05-08",
+   "title": "Drinking the Gods. Medicine and Myth Between the Americas and the West",
+   "venue": {
+    "it": "Università Roma Tre",
+    "en": "University of Roma Tre"
+   },
+   "city": "Roma",
+   "description": {
+    "it": "Convegno internazionale «Nutritional Knowledge and Practices in Modern Europe».",
+    "en": "International conference «Nutritional Knowledge and Practices in Modern Europe»."
+   }
+  },
+  {
+   "date": "2025-06-11",
+   "title": "Philosophy in the Cave",
+   "venue": {
+    "it": "Università di Palermo",
+    "en": "University of Palermo"
+   },
+   "city": "Palermo",
+   "description": {
+    "it": "Convegno internazionale «Embodying Visual Culture».",
+    "en": "International conference «Embodying Visual Culture»."
+   }
+  },
+  {
+   "date": "2025-09-24",
+   "title": "Materialism, ideals and political myths. Lange's reception of Schiller and its legacy",
+   "venue": {
+    "it": "Università di Napoli Federico II",
+    "en": "University of Naples Federico II"
+   },
+   "city": "Napoli",
+   "description": {
+    "it": "Convegno «The Neo-Kantian Reception of Schiller».",
+    "en": "Conference «The Neo-Kantian Reception of Schiller»."
+   }
+  },
+  {
+   "date": "2027-02-18",
+   "end_date": "2027-02-19",
+   "title": {
+    "it": "Convegno «Destra esoterica / Esoteric Right»",
+    "en": "Conference: «Destra esoterica / Esoteric Right»"
+   },
+   "venue": {
+    "it": "Università Roma Tre",
+    "en": "University of Roma Tre"
+   },
+   "city": "Roma",
+   "with": "S. Botta, S. De Matteis"
   }
  ]
 }
