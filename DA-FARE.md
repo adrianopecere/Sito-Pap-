@@ -34,24 +34,3 @@ locandina: il PDF viene messo sul sito e collegato all'evento.
 - [ ] Aggiungere fra le conferenze 13/11/2023, «Dalle Baccanti al pensiero della
       differenza», con A. Cavarero, Teatro Palladium, Roma («Filosofia in dialogo»), se
       lo si vuole nel CV.
-
-## 4. Da decidere: dividere la pagina Incontri ed eventi in due sottosezioni
-
-Idea: separare le **relazioni accademiche** (convegni, seminari, workshop) dagli
-**incontri pubblici** (presentazioni di libri, festival, rassegne, scuole). Richiede una
-modifica al programma che genera il sito e una scelta di impostazione: vedi la proposta
-nella conversazione del 21 dicembre 2026. Prima di farla serve:
-
-- [ ] scegliere l'impostazione della pagina (sottosezioni, pulsanti di filtro, che cosa
-      va in home);
-- [ ] confermare i nomi delle due sottosezioni in italiano e in inglese;
-- [ ] decidere la classificazione degli eventi dubbi:
-  - 21/4/2023, «Life & Miracles», Fondazione Cini, Venezia (lezione pubblica);
-  - 28/5/2023, «La natura della mente», Festival Treccani, Roma;
-  - 13/11/2023, «Dalle Baccanti al pensiero della differenza», Teatro Palladium
-    (rivolto alle scuole);
-  - 13/12/2023, «La natura della mente», Collegio Ghislieri, Pavia
-    (presentazione di un libro accademico in sede universitaria);
-  - 15/4/2024, «Come capire le menti animali», Università di Bari (seminario per i
-    dottorati);
-  - 13/7/2026, «La roccia, il corpo e la danza», Scuola Piccola Zattere, Venezia.

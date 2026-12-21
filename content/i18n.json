@@ -267,6 +267,22 @@
   "en": "Past events",
   "it": "Eventi passati"
  },
+ "events.academic": {
+  "en": "Academic talks",
+  "it": "Relazioni accademiche"
+ },
+ "events.public": {
+  "en": "Public talks & book presentations",
+  "it": "Incontri pubblici e presentazioni"
+ },
+ "events.kind_academic": {
+  "en": "Academic talk",
+  "it": "Relazione accademica"
+ },
+ "events.kind_public": {
+  "en": "Public talk",
+  "it": "Incontro pubblico"
+ },
  "events.none_upcoming": {
   "en": "No events are scheduled at the moment.",
   "it": "Al momento non ci sono eventi in programma."

@@ -43,6 +43,7 @@ PAGES = {
     'about': 'about/',
     'privacy': 'privacy/',
 }
+EVENT_KINDS = ('academic', 'public')     # order of the sub-sections of past events
 NAV = ['books', 'papers', 'essays', 'stories', 'events', 'media', 'about']
 OLD_URLS = {  # addresses of the previous (Jimdo) site that no longer exist
     '/informazioni-legali/': '/privacy/',
@@ -179,6 +180,8 @@ class Site:
             where = f'events.json "{self.pick(ev.get("title"), "it") or "?"}"'
             if not ev.get('title'):
                 self.errors.append('events.json: an event has no title')
+            if ev.get('kind') not in EVENT_KINDS:
+                self.errors.append(f'{where}: "kind" must be "academic" or "public"')
             for key in ('date', 'end_date'):
                 if key == 'end_date' and not ev.get(key):
                     continue
@@ -562,9 +565,10 @@ class Page:
         if ev.get('url'):
             label = self.pick(ev.get('link_label')) or self.t('events.details')
             link = f'<p class="event__links">{self.chip(label, ev["url"])}</p>'
-        return f'''<{tag} class="event" data-event-start="{ev['date']}" data-event-end="{end.isoformat()}">
+        kind = ev.get('kind', 'public')
+        return f'''<{tag} class="event" data-event-start="{ev['date']}" data-event-end="{end.isoformat()}" data-event-kind="{kind}">
 <p class="event__date"><time datetime="{stamp}">{e(self.fmt_date(start, end))}</time>{small_html}</p>
-<div><p class="event__title">{e(self.pick(ev['title']))}</p>{meta_html}{desc_html}{link}</div>
+<div><span class="entry__series event__kind">{e(self.t('events.kind_' + kind))}</span><p class="event__title">{e(self.pick(ev['title']))}</p>{meta_html}{desc_html}{link}</div>
 </{tag}>'''
 
     def split_events(self):
@@ -798,7 +802,14 @@ class Page:
     def page_events(self):
         upcoming, past = self.split_events()
         up = ''.join(self.event_item(ev) for ev in upcoming)
-        pa = ''.join(self.event_item(ev) for ev in past)
+        subs, pills = '', ''
+        for kind in EVENT_KINDS:
+            items = [ev for ev in past if ev.get('kind', 'public') == kind]
+            pills += f'<a class="pill" href="#events-{kind}">{e(self.t("events." + kind))}</a>'
+            subs += f'''<section class="events-sub" id="events-{kind}" data-events-past-group{'' if items else ' hidden'}>
+<h3 class="h3 events-sub__head">{e(self.t('events.' + kind))}</h3>
+<ul class="events" data-events-past="{kind}">{''.join(self.event_item(ev) for ev in items)}</ul>
+</section>'''
         body = f'''<section class="section" data-events>
 <div class="wrap">
 <section class="group">
@@ -808,7 +819,8 @@ class Page:
 </section>
 <section class="group" data-events-past-section{'' if past else ' hidden'}>
 <div class="group__head"><h2 class="h2">{e(self.t('events.past'))}</h2></div>
-<ul class="events" data-events-past>{pa}</ul>
+<nav class="subnav events-jump" aria-label="{e(self.t('events.past'))}">{pills}</nav>
+{subs}
 </section>
 </div>
 </section>'''

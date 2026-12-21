@@ -181,6 +181,7 @@ anche in home (al massimo tre, i più vicini).
 |---|---|---|
 | `date` | obbligatorio | Giorno dell'evento (o primo giorno), `AAAA-MM-GG`. |
 | `title` | obbligatorio | Titolo. Il titolo di un libro o di un intervento resta in originale; la parte descrittiva («Presentazione di…») va nelle due lingue. |
+| `kind` | obbligatorio | `academic` (convegni, seminari, workshop, contesti di ricerca) oppure `public` (presentazioni di libri, festival, rassegne, scuole). Decide in quale sottosezione dei passati compare. Se non è chiaro, chiedi. |
 | `end_date` | facoltativo | Ultimo giorno, `AAAA-MM-GG`, per eventi di più giorni. |
 | `time` | facoltativo | Ora locale, `HH:MM` su 24 ore (`18:30`). |
 | `venue` | facoltativo | Luogo (libreria, università, festival). |
@@ -198,7 +199,9 @@ nelle due lingue, con il giorno della settimana. Se il proprietario non dice l'a
 giorno esatto, chiedilo.
 
 **Ordinamento**: automatico, l'ordine nel file non conta. Gli eventi futuri sono elencati
-dal più vicino al più lontano, quelli passati dal più recente. Il passaggio da «Prossimi»
+dal più vicino al più lontano, tutti insieme, con l'etichetta «Relazione accademica» o
+«Incontro pubblico». I passati, dal più recente, sono divisi in due sottosezioni:
+«Relazioni accademiche» e «Incontri pubblici e presentazioni». Il passaggio da «Prossimi»
 a «Passati» avviene da solo il giorno dopo la fine dell'evento, anche senza rigenerare il
 sito. Gli eventi passati non vanno cancellati.
 
@@ -212,6 +215,7 @@ sito. Gli eventi passati non vanno cancellati.
       "it": "Presentazione di «Il senso della natura»",
       "en": "Book presentation: «Il senso della natura»"
      },
+     "kind": "public",
      "venue": {
       "it": "Sala delle Mura, Castello Sforzesco",
       "en": "Sala delle Mura, Castello Sforzesco"

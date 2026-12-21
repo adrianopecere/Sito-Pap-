@@ -258,6 +258,12 @@ html:not(.js) .tools [data-needs-js] { display: none; }
 .events--upcoming .event { border-top: 2px solid var(--basalt); }
 @media (min-width: 44rem) { .event { grid-template-columns: 11rem minmax(0, 1fr); } }
 .event[hidden] { display: none; }
+.event__kind { margin-bottom: 0.2rem; }
+[data-events-past] .event__kind { display: none; }
+.events-jump { margin-bottom: 2rem; }
+.events-sub + .events-sub { margin-top: clamp(2.5rem, 5vw, 3.5rem); }
+.events-sub__head { margin-bottom: 0.6rem; }
+.events-sub[hidden] { display: none; }
 
 /* ------------------------------------------------------------ home digest */
 .digest { display: grid; gap: clamp(2rem, 4vw, 3.5rem); }

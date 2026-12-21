@@ -1,5 +1,5 @@
 {
- "_help": "One object per event, in any order. Required: date (YYYY-MM-DD) and title. Optional: time (HH:MM), end_date, venue, city, with (other speakers), description, url (link to the event page), link_label. title, venue, with and description can be plain text (shown in both languages) or {\"en\": \"...\", \"it\": \"...\"}. The site sorts events and moves them from 'Upcoming' to 'Past' by itself.",
+ "_help": "One object per event, in any order. Required: date (YYYY-MM-DD), title and kind (\"academic\" for conferences, seminars and workshops; \"public\" for book presentations, festivals and other public events). Optional: time (HH:MM), end_date, venue, city, with (other speakers), description, url (link to the event page), link_label. title, venue, with and description can be plain text (shown in both languages) or {\"en\": \"...\", \"it\": \"...\"}. The site sorts events and moves them from 'Upcoming' to 'Past' by itself.",
  "_example": {
   "date": "2024-05-25",
   "time": "18:00",
@@ -7,6 +7,7 @@
    "it": "Presentazione di «Il senso della natura»",
    "en": "Book presentation: «Il senso della natura»"
   },
+  "kind": "public",
   "venue": {
    "it": "Sala delle Mura, Castello Sforzesco",
    "en": "Sala delle Mura, Castello Sforzesco"
@@ -23,6 +24,7 @@
   {
    "date": "2023-04-21",
    "title": "Life & Miracles",
+   "kind": "academic",
    "venue": {
     "it": "Fondazione Giorgio Cini, Isola di San Giorgio Maggiore",
     "en": "Fondazione Giorgio Cini, Isola di San Giorgio Maggiore"
@@ -40,6 +42,7 @@
     "it": "Dialogo con Alessandro Testa",
     "en": "In conversation with Alessandro Testa"
    },
+   "kind": "public",
    "venue": {
     "it": "Lettera 423, Festival della Lettura",
     "en": "Lettera 423 reading festival"
@@ -52,6 +55,7 @@
     "it": "Presentazione di «Il dio che danza»",
     "en": "Book presentation: «Il dio che danza»"
    },
+   "kind": "public",
    "venue": "Teatro della Tosse",
    "city": "Genova",
    "with": "Alessandra Vannucci"
@@ -63,6 +67,7 @@
     "it": "Presentazione di «La natura della mente»",
     "en": "Book presentation: «La natura della mente»"
    },
+   "kind": "public",
    "venue": "Festival Treccani della lingua italiana",
    "city": "Roma",
    "url": "https://www.carocci.it/appuntamenti/categoria/presentazioni/2023-05"
@@ -74,6 +79,7 @@
     "it": "Presentazione di «Il dio che danza»",
     "en": "Book presentation: «Il dio che danza»"
    },
+   "kind": "public",
    "venue": "Villa Aldini",
    "city": "Bologna",
    "description": {
@@ -88,6 +94,7 @@
     "it": "Incontro su «Il dio che danza»",
     "en": "Talk on «Il dio che danza»"
    },
+   "kind": "public",
    "venue": "L'Officina APS",
    "city": "Città della Pieve",
    "url": "https://www.officinaaps.org/en/attivita-e-collaborazioni/for-the-cycle-on-the-footsteps-of-a-dancing-god-a-meeting-with-paolo-pecere/"
@@ -99,6 +106,7 @@
     "it": "Presentazione di «La natura della mente»",
     "en": "Book presentation: «La natura della mente»"
    },
+   "kind": "academic",
    "venue": {
     "it": "Collegio Ghislieri, ciclo «I libri della filosofia»",
     "en": "Collegio Ghislieri, «I libri della filosofia» series"
@@ -114,6 +122,7 @@
    "date": "2024-04-15",
    "time": "15:00",
    "title": "Come capire le menti animali (e quindi la nostra)",
+   "kind": "academic",
    "venue": {
     "it": "Università di Bari, Sala riunioni del DIRIUM",
     "en": "University of Bari, DIRIUM meeting room"
@@ -129,6 +138,7 @@
    "date": "2024-04-15",
    "time": "18:00",
    "title": "Il senso della natura. Sette sentieri per la terra",
+   "kind": "public",
    "venue": {
     "it": "Libreria Laterza, rassegna «Primavera Filosofica»",
     "en": "Libreria Laterza, «Primavera Filosofica» series"
@@ -140,6 +150,7 @@
    "date": "2024-03-07",
    "time": "12:00",
    "title": "The Turn in Kant's Dynamics and its Motivations",
+   "kind": "academic",
    "venue": "Université libre de Bruxelles",
    "city": {
     "it": "Bruxelles",
@@ -158,6 +169,7 @@
     "it": "Presentazione di «Il senso della natura»",
     "en": "Book presentation: «Il senso della natura»"
    },
+   "kind": "public",
    "venue": {
     "it": "Orto Botanico, rassegna «Amici del libro»",
     "en": "Orto Botanico, «Amici del libro» series"
@@ -172,6 +184,7 @@
     "it": "Presentazione di «Il senso della natura»",
     "en": "Book presentation: «Il senso della natura»"
    },
+   "kind": "public",
    "venue": "Libreria Moderna Udinese",
    "city": "Udine",
    "with": "Remo Andrea Politeo",
@@ -188,6 +201,7 @@
     "it": "Presentazione di «Il senso della natura»",
     "en": "Book presentation: «Il senso della natura»"
    },
+   "kind": "public",
    "venue": "Musei Civici",
    "city": "Reggio Emilia",
    "description": {
@@ -203,6 +217,7 @@
     "it": "Presentazione di «Il senso della natura»",
     "en": "Book presentation: «Il senso della natura»"
    },
+   "kind": "public",
    "venue": {
     "it": "Sala delle Mura, Castello Sforzesco",
     "en": "Sala delle Mura, Castello Sforzesco"
@@ -222,6 +237,7 @@
     "it": "Presentazione di «Il senso della natura»",
     "en": "Book presentation: «Il senso della natura»"
    },
+   "kind": "public",
    "venue": "MAXXI, Sala Carlo Scarpa",
    "city": "Roma",
    "with": "Tiziana Lo Porto",
@@ -237,6 +253,7 @@
     "it": "Presentazione di «Il senso della natura»",
     "en": "Book presentation: «Il senso della natura»"
    },
+   "kind": "public",
    "venue": "Una Marina di Libri",
    "city": "Palermo",
    "with": "Michele Cometa"
@@ -247,6 +264,7 @@
     "it": "«Il senso della natura», diretta del podcast «Illuminismo psichedelico»",
     "en": "«Il senso della natura», live recording of the podcast «Illuminismo psichedelico»"
    },
+   "kind": "public",
    "venue": "Wood & Connection",
    "city": "Caserta",
    "url": "https://www.audible.it/podcast/111-Il-Senso-della-Natura-Live-a-Wood-Connection/B0D799RMF5",
@@ -262,6 +280,7 @@
     "it": "Presentazione di «Il senso della natura»",
     "en": "Book presentation: «Il senso della natura»"
    },
+   "kind": "public",
    "venue": "Libreria Laformadelibro",
    "city": "Padova",
    "with": "Martino Dalla Valle",
@@ -273,6 +292,7 @@
     "it": "Presentazione di «Il senso della natura»",
     "en": "Book presentation: «Il senso della natura»"
    },
+   "kind": "public",
    "venue": "Ocean Space",
    "city": "Venezia",
    "with": "Davide Tolfo",
@@ -282,6 +302,7 @@
    "date": "2024-07-05",
    "time": "18:30",
    "title": "Sette sentieri per la Terra",
+   "kind": "public",
    "venue": {
     "it": "Piazza del Plebiscito, Ulisse Fest",
     "en": "Piazza del Plebiscito, Ulisse Fest"
@@ -292,6 +313,7 @@
   {
    "date": "2024-09-07",
    "title": "Risvegliare il senso della natura",
+   "kind": "public",
    "venue": "Festivaletteratura",
    "city": "Mantova",
    "description": {
@@ -303,6 +325,7 @@
   {
    "date": "2024-10-09",
    "title": "The autonomy of mind and reason",
+   "kind": "academic",
    "venue": "Italian Academy, Columbia University",
    "city": "New York",
    "description": {
@@ -318,6 +341,7 @@
     "it": "Presentazione di «Il senso della natura»",
     "en": "Book presentation: «Il senso della natura»"
    },
+   "kind": "public",
    "venue": {
     "it": "Libreria Sullaluna",
     "en": "Sullaluna bookshop"
@@ -332,6 +356,7 @@
     "it": "Incontro: «Il senso della natura»",
     "en": "Talk: «Il senso della natura»"
    },
+   "kind": "public",
    "venue": {
     "it": "Associazione «La città invisibile»",
     "en": "«La città invisibile» association"
@@ -342,6 +367,7 @@
   {
    "date": "2025-02-27",
    "title": "L'alternativa nomade",
+   "kind": "public",
    "venue": "Palazzo delle Esposizioni",
    "city": "Roma",
    "with": {
@@ -365,6 +391,7 @@
     "it": "Presentazione di «Il senso della natura»",
     "en": "Book presentation: «Il senso della natura»"
    },
+   "kind": "public",
    "venue": {
     "it": "Unimont, rassegna «racCONTA LA MONTAGNA»",
     "en": "Unimont, «racCONTA LA MONTAGNA» series"
@@ -378,6 +405,7 @@
     "it": "Incontro: «Il senso della natura»",
     "en": "Talk: «Il senso della natura»"
    },
+   "kind": "public",
    "venue": "L'Officina APS",
    "city": "Città della Pieve",
    "url": "https://www.officinaaps.org/en/attivita-e-collaborazioni/for-the-cycle-on-the-footsteps-of-a-dancing-god-a-meeting-with-paolo-pecere/"
@@ -386,6 +414,7 @@
    "date": "2025-08-31",
    "time": "21:30",
    "title": "La musica della natura",
+   "kind": "public",
    "venue": {
     "it": "Fortezza Firmafede, Festival della Mente",
     "en": "Fortezza Firmafede, Festival della Mente"
@@ -397,6 +426,7 @@
   {
    "date": "2025-09-14",
    "title": "2084 – Pensiero stupendo",
+   "kind": "public",
    "description": {
     "it": "Festival organizzato da Belleville La Scuola.",
     "en": "Festival organised by Belleville La Scuola."
@@ -408,6 +438,7 @@
    "date": "2025-11-24",
    "time": "18:30",
    "title": "Aquí debajo había un bosque: el sentido de viajar hoy",
+   "kind": "public",
    "venue": "CCCB",
    "city": {
     "it": "Barcellona",
@@ -420,6 +451,7 @@
    "date": "2026-02-14",
    "time": "12:00",
    "title": "Il senso della Terra. Raccontare e comprendere i luoghi dall’ecologia alla letteratura",
+   "kind": "public",
    "venue": {
     "it": "Fonderie Limone, rassegna «Rivelazioni» (Moncalieri Legge)",
     "en": "Fonderie Limone, «Rivelazioni» series (Moncalieri Legge)"
@@ -434,6 +466,7 @@
     "it": "Presentazione di «Nature ribelli. Viaggio nella metamorfosi climatica alle foci del Po»",
     "en": "Book presentation: «Nature ribelli. Viaggio nella metamorfosi climatica alle foci del Po»"
    },
+   "kind": "public",
    "venue": "TESTO, Stazione Leopolda",
    "city": "Firenze",
    "with": {
@@ -452,6 +485,7 @@
     "it": "Dialogo sull'origine dell'arte",
     "en": "A dialogue on the origins of art"
    },
+   "kind": "public",
    "venue": {
     "it": "Teatro Kismet, rassegna «Umano non umano»",
     "en": "Teatro Kismet, «Umano non umano» series"
@@ -464,6 +498,7 @@
    "date": "2026-07-13",
    "time": "18:00",
    "title": "La roccia, il corpo e la danza: intorno all'arte preistorica",
+   "kind": "public",
    "venue": "Scuola Piccola Zattere",
    "city": "Venezia",
    "with": "Cristina Kristal Rizzo",
@@ -473,6 +508,7 @@
    "date": "2026-09-04",
    "time": "18:45",
    "title": "Il fuoco e la terra",
+   "kind": "public",
    "venue": {
     "it": "Teatro degli Impavidi, Festival della Mente",
     "en": "Teatro degli Impavidi, Festival della Mente"
@@ -484,6 +520,7 @@
    "date": "2026-10-16",
    "time": "11:00",
    "title": "Qualcosa ci muove",
+   "kind": "public",
    "venue": {
     "it": "Circolo dei lettori, Torino Spiritualità",
     "en": "Circolo dei lettori, Torino Spiritualità"
@@ -499,6 +536,7 @@
    "date": "2026-12-11",
    "time": "17:00",
    "title": "Che cos'è l'arte preistorica?",
+   "kind": "public",
    "venue": {
     "it": "Museo di Storia Naturale, Palæomovies Film Fest",
     "en": "Natural History Museum, Palæomovies Film Fest"
@@ -512,6 +550,7 @@
     "it": "Convegno «Crisi e storia. A partire da Ernesto de Martino»",
     "en": "Conference: «Crisi e storia. A partire da Ernesto de Martino»"
    },
+   "kind": "academic",
    "venue": {
     "it": "Università Roma Tre",
     "en": "University of Roma Tre"
@@ -525,6 +564,7 @@
   {
    "date": "2023-10-26",
    "title": "The hand and the figure. Hypotheses on prehistoric 'art'",
+   "kind": "academic",
    "venue": {
     "it": "Università di Napoli Federico II",
     "en": "University of Naples Federico II"
@@ -539,12 +579,14 @@
   {
    "date": "2024-01-17",
    "title": "La dissoluzione della materia. L'eredità della fisica kantiana",
+   "kind": "academic",
    "venue": "Istituto Italiano per gli Studi Filosofici",
    "city": "Napoli"
   },
   {
    "date": "2024-02-29",
    "title": "L'animismo oggi. Osservazioni filosofiche",
+   "kind": "academic",
    "venue": {
     "it": "Sapienza Università di Roma",
     "en": "Sapienza University of Rome"
@@ -554,6 +596,7 @@
   {
    "date": "2025-05-08",
    "title": "Drinking the Gods. Medicine and Myth Between the Americas and the West",
+   "kind": "academic",
    "venue": {
     "it": "Università Roma Tre",
     "en": "University of Roma Tre"
@@ -567,6 +610,7 @@
   {
    "date": "2025-06-11",
    "title": "Philosophy in the Cave",
+   "kind": "academic",
    "venue": {
     "it": "Università di Palermo",
     "en": "University of Palermo"
@@ -580,6 +624,7 @@
   {
    "date": "2025-09-24",
    "title": "Materialism, ideals and political myths. Lange's reception of Schiller and its legacy",
+   "kind": "academic",
    "venue": {
     "it": "Università di Napoli Federico II",
     "en": "University of Naples Federico II"
@@ -597,6 +642,7 @@
     "it": "Convegno «Destra esoterica / Esoteric Right»",
     "en": "Conference: «Destra esoterica / Esoteric Right»"
    },
+   "kind": "academic",
    "venue": {
     "it": "Università Roma Tre",
     "en": "University of Roma Tre"
@@ -607,6 +653,7 @@
   {
    "date": "2023-02-04",
    "title": "Plant Cognition After Darwin: Soul, Intelligence, Consciousness",
+   "kind": "academic",
    "description": {
     "it": "Workshop internazionale online «The Boundaries of Cognition and Subjectivity: Scientific, Theoretical and Historical Perspectives», organizzato da M. Bianchi, R. Chiaradonna, P. Pecere e S. Pollo.",
     "en": "International online workshop «The Boundaries of Cognition and Subjectivity: Scientific, Theoretical and Historical Perspectives», organised by M. Bianchi, R. Chiaradonna, P. Pecere and S. Pollo."
@@ -617,6 +664,7 @@
   {
    "date": "2023-03-06",
    "title": "Kant e i due io",
+   "kind": "academic",
    "venue": {
     "it": "Pontificia Università Gregoriana",
     "en": "Pontifical Gregorian University"
@@ -626,6 +674,7 @@
   {
    "date": "2023-04-28",
    "title": "Tu che mi guardi, tu che mi racconti",
+   "kind": "academic",
    "venue": {
     "it": "Università Roma Tre, Aula Verra",
     "en": "University of Roma Tre, Aula Verra"
@@ -639,6 +688,7 @@
   {
    "date": "2023-06-25",
    "title": "Plant consciousness after Darwin: a proposal",
+   "kind": "academic",
    "venue": "New York University",
    "city": "New York",
    "description": {
@@ -650,6 +700,7 @@
    "date": "2023-06-30",
    "time": "13:00",
    "title": "Kant and Chemical Conjectures on Empirical Thinking",
+   "kind": "academic",
    "venue": "Freie Universität Berlin",
    "city": {
     "it": "Berlino",
@@ -665,6 +716,7 @@
    "date": "2023-11-13",
    "time": "10:50",
    "title": "Dalle Baccanti al pensiero della differenza",
+   "kind": "public",
    "venue": "Teatro Palladium",
    "city": "Roma",
    "with": "Adriana Cavarero",
