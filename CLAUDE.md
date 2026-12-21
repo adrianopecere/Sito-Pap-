@@ -12,7 +12,8 @@ pagine, aprire una pull request e dirgli in parole semplici che cosa comparirà 
 
 Non hai memoria delle sessioni precedenti e non ti serve: tutto è in questo file, in
 `NOTE-MIGRAZIONE.md` (che cosa è stato migrato da Jimdo e che cosa resta aperto) e in
-`MESSA-ONLINE.md` (i passi per hosting e dominio). Se il proprietario chiede aiuto per il
+`MESSA-ONLINE.md` (i passi per hosting e dominio) e in `DA-FARE.md` (promemoria
+delle cose aperte: aggiornalo quando una è fatta o se ne aggiunge una). Se il proprietario chiede aiuto per il
 dominio, segui `MESSA-ONLINE.md` e spunta le caselle man mano; quando l'ultima è spuntata,
 cancella quel file e i riferimenti a esso qui sopra.
 
