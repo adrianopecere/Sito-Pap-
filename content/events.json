@@ -533,7 +533,8 @@
    "description": {
     "it": "Convegno «La mano, il cervello, la parola».",
     "en": "Conference «La mano, il cervello, la parola»."
-   }
+   },
+   "url": "https://philevents.org/event/show/112790"
   },
   {
    "date": "2024-01-17",
@@ -607,9 +608,11 @@
    "date": "2023-02-04",
    "title": "Plant Cognition After Darwin: Soul, Intelligence, Consciousness",
    "description": {
-    "it": "Workshop internazionale «The Boundaries of Cognition and Subjectivity: Scientific, Theoretical and Historical Perspectives».",
-    "en": "International workshop «The Boundaries of Cognition and Subjectivity: Scientific, Theoretical and Historical Perspectives»."
-   }
+    "it": "Workshop internazionale online «The Boundaries of Cognition and Subjectivity: Scientific, Theoretical and Historical Perspectives», organizzato da M. Bianchi, R. Chiaradonna, P. Pecere e S. Pollo.",
+    "en": "International online workshop «The Boundaries of Cognition and Subjectivity: Scientific, Theoretical and Historical Perspectives», organised by M. Bianchi, R. Chiaradonna, P. Pecere and S. Pollo."
+   },
+   "url": "https://www.uniroma3.it/articoli/the-boundaries-of-cognition-and-subjectivity-scientific-theoretical-and-historical-perspectives-317615",
+   "venue": "Online"
   },
   {
    "date": "2023-03-06",
@@ -654,7 +657,8 @@
    "description": {
     "it": "Convegno internazionale «Chemical Transformations of Medical Relevance in the Eighteenth Century».",
     "en": "International conference «Chemical Transformations of Medical Relevance in the Eighteenth Century»."
-   }
+   },
+   "url": "https://www.episteme.fu-berlin.de/veranstaltungen/Vorschau/2023/tagung_chemical-transformations.html"
   }
  ]
 }
