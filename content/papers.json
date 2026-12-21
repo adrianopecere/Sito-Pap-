@@ -40,6 +40,11 @@
      ]
     },
     {
+     "title": "The European (Re-)Discovery of yagé in the Amazon: Narratives, Research, Critique",
+     "details": "\"Azimuth\" (2025).",
+     "year": 2025
+    },
+    {
      "title": "Caves, Hands and Therianthropes: Methodological Notes for a Philosophy of Prehistoric Art",
      "details": "\"Mechane\", no. 10 (2025), pp. 99-122.",
      "year": 2025,
@@ -52,22 +57,6 @@
       {
        "kind": "pdf",
        "url": "https://mimesisjournals.com/ojs/index.php/mechane/article/download/6106/4577"
-      }
-     ]
-    },
-    {
-     "title": "Synthesis and the Unity of Mind: From Idealistic Philosophy to Psychology (and Back)",
-     "details": "in Lukas M. Verburgt (ed.), \"The Early Years of Mind: Making Contemporary Philosophy and Psychology\" (Oxford, 2025; online edn, Oxford Academic, 24 July 2025).",
-     "year": 2025,
-     "url": "https://doi.org/10.1093/oso/9780192869296.003.0005",
-     "links": [
-      {
-       "kind": "link",
-       "url": "https://academic.oup.com/book/60597/chapter-abstract/524354219?redirectedFrom=PDF"
-      },
-      {
-       "kind": "preprint",
-       "url": "https://acrobat.adobe.com/id/urn:aaid:sc:EU:1305e4ca-3f9a-4446-84cf-e5d1902f3983"
       }
      ]
     },
@@ -88,8 +77,20 @@
      ]
     },
     {
+     "title": "From Mazatec veladas to psychedelic medicine. Notes on psylocibin mushrooms between philosophy, medicine and ethnography",
+     "details": "\"Mefisto\", 8/2 (2024), pp. 73-84.",
+     "year": 2024,
+     "url": "https://doi.org/10.4454/mefisto.8-2.1247",
+     "links": [
+      {
+       "kind": "pdf",
+       "url": "files/2024-mazatec-veladas.pdf"
+      }
+     ]
+    },
+    {
      "title": "L'animismo oggi. Un'ipotesi tra filosofia e antropologia",
-     "details": "\"Prospettive filosofiche\", (2024)",
+     "details": "\"Prospettive filosofiche\", 35 (2024), pp. 155-170.",
      "year": 2024,
      "links": [
       {
@@ -327,6 +328,47 @@
    },
    "items": [
     {
+     "title": "Platonic Physics and Cosmological Becoming: Cassirer and Whitehead on the Timaeus",
+     "details": "in F. Petrucci (ed.), <em>Plato’s Timaeus</em>, De Gruyter 2026 (online edition).",
+     "year": 2026,
+     "links": [
+      {
+       "kind": "link",
+       "url": "https://www.degruyterbrill.com/database/wpr/entry/wpr.32830202/html"
+      },
+      {
+       "kind": "preprint",
+       "url": "files/2026-timaeus-preprint.docx"
+      }
+     ]
+    },
+    {
+     "title": "Materialism, Ideals and Political Myths. Friedrich Lange's Interpretation of Schiller and its Legacy",
+     "details": "in C. Russo Krauss (ed.), <em>The Neo-Kantian Reception of Schiller</em>, FedOAPress, Napoli 2026 (Studies in Neo-Kantianism, 8), pp. 41-53.",
+     "year": 2026
+    },
+    {
+     "title": "Il pensiero magico tra filosofia e politica. De Martino lettore di Cassirer",
+     "details": "in S. De Matteis, P. Pecere (a cura di), <em>Crisi e storia. A partire da Ernesto de Martino</em>, Meltemi, Milano 2025, pp. 57-84.",
+     "year": 2025
+    },
+    {
+     "title": "Synthesis and the Unity of Mind: From Idealistic Philosophy to Psychology (and Back)",
+     "details": "in Lukas M. Verburgt (ed.), <em>The Early Years of Mind: Making Contemporary Philosophy and Psychology</em> (Oxford, 2025; online edn, Oxford Academic, 24 July 2025), pp. 107-125.",
+     "year": 2025,
+     "url": "https://doi.org/10.1093/oso/9780192869296.003.0005",
+     "links": [
+      {
+       "kind": "link",
+       "url": "https://academic.oup.com/book/60597/chapter-abstract/524354219?redirectedFrom=PDF"
+      },
+      {
+       "kind": "preprint",
+       "url": "https://acrobat.adobe.com/id/urn:aaid:sc:EU:1305e4ca-3f9a-4446-84cf-e5d1902f3983"
+      }
+     ]
+    },
+    {
      "title": "Magical thinking between philosophy and politics. Ernesto De Martino reader of Ernst Cassirer",
      "details": "in C. Brentari, S. Carannante (eds.), <em>Le eredità filosofiche di Ernst Cassirer</em>, Quaderni di Filosofia, Storia e Beni culturali 22, Università di Trento, 2025, pp. 237-262.",
      "year": 2025,
@@ -338,8 +380,8 @@
      ]
     },
     {
-     "title": "Fine dei mondi, futuro sulla Terra",
-     "details": "in AAVV, <em>Sta arrivando la fine del mondo</em>, UTET, Torino 2024, pp. 187-199.",
+     "title": "Fine del mondo e vita sulla Terra",
+     "details": "in AA.VV., <em>Sta arrivando la fine del mondo</em>, UTET, Torino 2024, pp. 177-189.",
      "year": 2024,
      "links": [
       {
@@ -375,8 +417,8 @@
      ]
     },
     {
-     "title": "Lambert, Kant and Solidity. A Matter of Method",
-     "details": "in A. Hahmann, S. Klinger (eds.), <em>Kant and Eighteenth Century German Philosophy</em>, De Gruyter 2023, pp. 115ss.",
+     "title": "Lambert, Kant and Solidity: A Matter of Method",
+     "details": "in A. Hahmann, S. Klingner (eds.), <em>Kant and Eighteenth-Century German Philosophy: Contexts, Influences and Controversies</em>, De Gruyter, Berlin-Boston 2023, pp. 185-202.",
      "year": 2023,
      "links": [
       {
@@ -604,6 +646,41 @@
    ]
   },
   {
+   "id": "prefaces",
+   "title": {
+    "en": "Prefaces, introductions and afterwords",
+    "it": "Prefazioni, introduzioni e postfazioni"
+   },
+   "items": [
+    {
+     "title": "Prefazione",
+     "details": "in A. Krenak, <em>Futuro ancestrale</em>, trad. di D. Merlini, NERO, Roma 2025, pp. 7-19.",
+     "year": 2025
+    },
+    {
+     "title": "Prefazione",
+     "details": "in G.W. Leibniz, <em>Protogaea. Storia fisica del mondo</em>, a cura di F. Giampietri, Mimesis, Sesto San Giovanni 2025.",
+     "year": 2025,
+     "with": "A. Clericuzio, A. Ottaviani"
+    },
+    {
+     "title": "Apocalisse e metamorfosi",
+     "details": "postfazione a F. Danesi della Sala, <em>Nature ribelli</em>, wetlands, Venezia 2025.",
+     "year": 2025
+    },
+    {
+     "title": "Introduzione",
+     "details": "in L. Daston, <em>Contro natura</em>, Timeo, Palermo 2024, pp. 7-14.",
+     "year": 2024
+    },
+    {
+     "title": "Prefazione",
+     "details": "in R. Capra, <em>Filosofia del viaggio</em>, Mimesis, Sesto San Giovanni 2024.",
+     "year": 2024
+    }
+   ]
+  },
+  {
    "id": "reviews",
    "title": {
     "en": "Reviews",
@@ -671,7 +748,7 @@
    "items": [
     {
      "title": "Fine",
-     "details": "In: <em>Enciclopedia Italiana di Scienze, Lettere ed Arti</em>, XI Appendice, Treccani 2024.",
+     "details": "In: <em>Enciclopedia Italiana di Scienze, Lettere ed Arti</em>, XI Appendice, Istituto della Enciclopedia Italiana, Roma 2024, pp. 714-718.",
      "year": 2024,
      "links": [
       {

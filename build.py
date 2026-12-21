@@ -685,6 +685,7 @@ class Page:
             else:
                 cover = f'<div class="book__cover">{cover}</div>'
             desc = self.pick(b.get('desc')) if b.get('desc') else ''
+            imprint = self.pick(b.get('imprint')) if b.get('imprint') else ''
             links = []
             if b.get('url'):
                 links.append(f'<a class="pill" href="{e(self.href(b["url"]))}">{e(self.t("books.publisher_page"))}</a>')
@@ -693,7 +694,7 @@ class Page:
             rows += f'''<article class="book" id="{e(b['id'])}">
 {cover}
 <div>
-<h2 class="h3">{e(b['title'])}</h2>
+<h2 class="h3">{e(b['title'])}</h2>{f'<p class="entry__details">{e(imprint)}</p>' if imprint else ''}
 {f'<p class="book__desc">{e(desc)}</p>' if desc else ''}
 {f'<p class="book__links">{"".join(links)}</p>' if links else ''}
 </div>

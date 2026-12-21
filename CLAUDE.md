@@ -134,14 +134,15 @@ In home compare solo se il suo `id` è aggiunto alla lista `"recent"`.
 | `id` | obbligatorio | Identificativo unico: titolo abbreviato in minuscolo con trattini, senza accenti (`il-senso-della-natura`). |
 | `category` | obbligatorio | `research`, `fiction` oppure `textbooks`. |
 | `title` | obbligatorio | Titolo completo, in lingua originale. |
+| `imprint` | facoltativo | Riga sotto il titolo: curatori o coautori, editore, città, anno, premi. Testo semplice oppure `{"it": "…", "en": "…"}` (es. `"Sellerio, Palermo 2024"`). |
 | `cover` | obbligatorio per regola nostra | `img/covers/<id>.jpg`. Senza copertina la pagina si genera ma resta un riquadro vuoto: chiedi l'immagine. |
 | `desc` | facoltativo | Descrizione `{"it": "…", "en": "…"}`, solo testo. |
 | `original_language` | facoltativo | Lingua in cui è stata scritta la descrizione originale (`it`, `en`, `es`): è un promemoria, non compare sul sito. |
 | `url` | facoltativo | Pagina dell'editore. |
 | `downloads` | facoltativo | Lista di estratti scaricabili, `["files/nome.pdf"]`. |
 
-Non esiste un campo per ISBN, editore o anno: se il proprietario li vuole visibili, vanno
-scritti dentro `desc`.
+Editore, città e anno vanno in `imprint`, che compare nella pagina della categoria. Non
+esiste un campo per l'ISBN.
 
 **Date**: nessuna.
 
