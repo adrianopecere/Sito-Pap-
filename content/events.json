@@ -559,8 +559,8 @@
    },
    "city": "Roma",
    "description": {
-    "it": "Convegno internazionale «Nutritional Knowledge and Practices in Modern Europe».",
-    "en": "International conference «Nutritional Knowledge and Practices in Modern Europe»."
+    "it": "Convegno internazionale «Nutritional Knowledge and Practices in Modern Europe: Science, Ethics, and Health».",
+    "en": "International conference «Nutritional Knowledge and Practices in Modern Europe: Science, Ethics, and Health»."
    }
   },
   {
@@ -602,6 +602,59 @@
    },
    "city": "Roma",
    "with": "S. Botta, S. De Matteis"
+  },
+  {
+   "date": "2023-02-04",
+   "title": "Plant Cognition After Darwin: Soul, Intelligence, Consciousness",
+   "description": {
+    "it": "Workshop internazionale «The Boundaries of Cognition and Subjectivity: Scientific, Theoretical and Historical Perspectives».",
+    "en": "International workshop «The Boundaries of Cognition and Subjectivity: Scientific, Theoretical and Historical Perspectives»."
+   }
+  },
+  {
+   "date": "2023-03-06",
+   "title": "Kant e i due io",
+   "venue": {
+    "it": "Pontificia Università Gregoriana",
+    "en": "Pontifical Gregorian University"
+   },
+   "city": "Roma"
+  },
+  {
+   "date": "2023-04-28",
+   "title": "Tu che mi guardi, tu che mi racconti",
+   "venue": {
+    "it": "Università Roma Tre",
+    "en": "University of Roma Tre"
+   },
+   "city": "Roma",
+   "description": {
+    "it": "Workshop «Incontro con Adriana Cavarero», organizzato da Paolo Pecere.",
+    "en": "Workshop «Incontro con Adriana Cavarero», organised by Paolo Pecere."
+   }
+  },
+  {
+   "date": "2023-06-25",
+   "title": "Plant consciousness after Darwin: a proposal",
+   "venue": "New York University",
+   "city": "New York",
+   "description": {
+    "it": "Convegno dell'ASSC (Association for the Scientific Study of Consciousness).",
+    "en": "ASSC Conference (Association for the Scientific Study of Consciousness)."
+   }
+  },
+  {
+   "date": "2023-06-29",
+   "title": "Kant on the chemistry of mind",
+   "venue": "Freie Universität Berlin",
+   "city": {
+    "it": "Berlino",
+    "en": "Berlin"
+   },
+   "description": {
+    "it": "Convegno internazionale «Chemical Transformations of Medical Relevance in the Eighteenth Century».",
+    "en": "International conference «Chemical Transformations of Medical Relevance in the Eighteenth Century»."
+   }
   }
  ]
 }

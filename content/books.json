@@ -85,7 +85,7 @@
    "id": "soul-mind-and-brain",
    "category": "research",
    "title": "Soul, Mind and Brain from Descartes to Cognitive Science",
-   "imprint": "Springer, 2020",
+   "imprint": "Springer, Cham 2020",
    "cover": "img/covers/soul-mind-and-brain.jpg",
    "original_language": "en",
    "desc": {
@@ -99,8 +99,8 @@
    "category": "research",
    "title": "Il libro della natura, vol. I",
    "imprint": {
-    "it": "P. Pecere (a cura di). Carocci, 2015",
-    "en": "Edited by P. Pecere. Carocci, 2015"
+    "it": "P. Pecere (a cura di). Carocci, Roma 2015",
+    "en": "Edited by P. Pecere. Carocci, Rome 2015"
    },
    "cover": "img/covers/il-libro-della-natura-1.jpg",
    "original_language": "it",
@@ -114,7 +114,10 @@
    "id": "il-libro-della-natura-2",
    "category": "research",
    "title": "Il libro della natura, vol. II",
-   "imprint": "Carocci, 2015",
+   "imprint": {
+    "it": "P. Pecere (a cura di). Carocci, Roma 2015",
+    "en": "Edited by P. Pecere. Carocci, Rome 2015"
+   },
    "cover": "img/covers/il-libro-della-natura-2.jpg",
    "original_language": "it",
    "desc": {
@@ -127,6 +130,7 @@
    "id": "dalla-parte-di-alice",
    "category": "research",
    "title": "Dalla parte di Alice",
+   "imprint": "Mimesis, Sesto San Giovanni (MI) 2015",
    "cover": "img/covers/dalla-parte-di-alice.jpg",
    "original_language": "it",
    "desc": {
@@ -139,6 +143,10 @@
    "id": "quaestio-il-libro-filosofico",
    "category": "research",
    "title": "Quaestio. Il libro filosofico dall'antichità al XXI secolo",
+   "imprint": {
+    "it": "L. Del Corso, P. Pecere (a cura di). «Quaestio» 9/2011. Brepols-Edizioni di Pagina, Bari 2011",
+    "en": "Edited by L. Del Corso and P. Pecere. «Quaestio» 9/2011. Brepols-Edizioni di Pagina, Bari 2011"
+   },
    "cover": "img/covers/quaestio-il-libro-filosofico.jpg",
    "original_language": "en",
    "desc": {
@@ -167,6 +175,7 @@
    "id": "la-filosofia-della-natura-in-kant",
    "category": "research",
    "title": "La filosofia della natura in Kant",
+   "imprint": "Edizioni di Pagina, Bari 2009",
    "cover": "img/covers/la-filosofia-della-natura-in-kant.jpg",
    "original_language": "it",
    "desc": {
@@ -192,6 +201,10 @@
    "id": "principi-metafisici-della-scienza-della-natura",
    "category": "research",
    "title": "Principi metafisici della scienza della natura",
+   "imprint": {
+    "it": "I. Kant. Introduzione, traduzione e note di P. Pecere. Bompiani, Milano 2003",
+    "en": "I. Kant. Introduction, translation and notes by P. Pecere. Bompiani, Milan 2003"
+   },
    "cover": "img/covers/principi-metafisici-della-scienza-della-natura.jpg",
    "original_language": "it",
    "desc": {
@@ -298,9 +311,29 @@
    ]
   },
   {
+   "id": "la-vita-della-mente",
+   "category": "textbooks",
+   "title": "La vita della mente",
+   "imprint": {
+    "it": "Con R. Chiaradonna. 3 voll., Mondadori Education, Milano 2025",
+    "en": "With R. Chiaradonna. 3 vols., Mondadori Education, Milan 2025"
+   },
+   "cover": "img/covers/la-vita-della-mente.jpg",
+   "original_language": "it",
+   "desc": {
+    "it": "Un manuale di Filosofia che mette al centro testi, idee e argomentazione, con attività esperienziali e strumenti solidi per prepararsi all'Esame di Maturità.",
+    "en": "A philosophy textbook centred on texts, ideas and argument, with hands-on activities and solid tools to prepare for the Italian school-leaving exam (Esame di Maturità)."
+   },
+   "url": "https://www.mondadorieducation.it/catalogo/la-vita-della-mente-0073809/"
+  },
+  {
    "id": "vivere-la-conoscenza",
    "category": "textbooks",
    "title": "Vivere la conoscenza",
+   "imprint": {
+    "it": "Con R. Chiaradonna. 6 voll., Mondadori Education, Milano 2022",
+    "en": "With R. Chiaradonna. 6 vols., Mondadori Education, Milan 2022"
+   },
    "cover": "img/covers/vivere-la-conoscenza.jpg",
    "original_language": "it",
    "desc": {
@@ -313,6 +346,10 @@
    "id": "filosofia-in-dialogo",
    "category": "textbooks",
    "title": "Filosofia in dialogo",
+   "imprint": {
+    "it": "Con R. Chiaradonna. 3 voll., Mondadori Education, Milano 2023",
+    "en": "With R. Chiaradonna. 3 vols., Mondadori Education, Milan 2023"
+   },
    "cover": "img/covers/filosofia-in-dialogo.jpg",
    "original_language": "it",
    "desc": {
@@ -325,6 +362,10 @@
    "id": "la-ricerca-della-conoscenza",
    "category": "textbooks",
    "title": "La ricerca della conoscenza",
+   "imprint": {
+    "it": "Con R. Chiaradonna. 6 voll., Mondadori Education, Milano 2018",
+    "en": "With R. Chiaradonna. 6 vols., Mondadori Education, Milan 2018"
+   },
    "cover": "img/covers/la-ricerca-della-conoscenza.jpg",
    "original_language": "it",
    "desc": {
@@ -337,6 +378,10 @@
    "id": "le-vie-della-conoscenza",
    "category": "textbooks",
    "title": "Le vie della conoscenza",
+   "imprint": {
+    "it": "Con R. Chiaradonna. 3 voll., Mondadori Education, Milano 2019",
+    "en": "With R. Chiaradonna. 3 vols., Mondadori Education, Milan 2019"
+   },
    "cover": "img/covers/le-vie-della-conoscenza.jpg",
    "original_language": "it",
    "desc": {
@@ -349,6 +394,10 @@
    "id": "fisica-per-filosofi",
    "category": "textbooks",
    "title": "Fisica per filosofi",
+   "imprint": {
+    "it": "C. Cosmelli, con P. Pecere. Carocci, Roma 2021",
+    "en": "C. Cosmelli, with P. Pecere. Carocci, Rome 2021"
+   },
    "cover": "img/covers/fisica-per-filosofi.jpg",
    "original_language": "it",
    "desc": {
